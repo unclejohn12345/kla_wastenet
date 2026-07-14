@@ -1,0 +1,28 @@
+# KLA WasteNet MVP — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core Framework ────────────────────────────────────────────────────────────
+Django>=4.2,<5.0
+django-environ==0.11.2
+
+# ── Database ──────────────────────────────────────────────────────────────────
+# MySQL support (use when DB_ENGINE=django.db.backends.mysql)
+mysqlclient>=2.2.0   # requires: sudo apt install libmysqlclient-dev
+# OR use PyMySQL as a pure-python alternative:
+# PyMySQL>=1.1.0
+
+# ── SMS Providers (install at least one) ─────────────────────────────────────
+# Africa's Talking (primary — works great in Uganda)
+africastalking>=1.2.7
+
+# Twilio (fallback)
+twilio>=8.0.0
+
+# ── Development & Utilities ───────────────────────────────────────────────────
+Pillow>=10.0.0          # Image handling
+python-decouple>=3.8    # .env file support
+gunicorn>=21.2.0        # Production WSGI server
+whitenoise>=6.6.0       # Static file serving
+
+# ── Optional: Email (Gmail) ───────────────────────────────────────────────────
+# No extra packages needed for Gmail SMTP (built into Django)
